@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "question": "I need a laptop under $1000 for programming",
+    "expectedIntent": "search",
+    "expectedCategories": ["laptops"],
+    "expectedKeywords": ["laptop", "programming"]
+  },
+  {
+    "id": "2",
+    "question": "Find wireless headphones with noise cancellation",
+    "expectedIntent": "search",
+    "expectedCategories": ["headphones"],
+    "expectedKeywords": ["headphones", "noise", "wireless"]
+  },
+  {
+    "id": "3",
+    "question": "Compare iPhone and Samsung phones",
+    "expectedIntent": "compare",
+    "expectedCategories": ["phones"],
+    "expectedKeywords": ["compare", "iphone", "samsung"]
+  },
+  {
+    "id": "4",
+    "question": "Add the cheapest running shoes to my cart",
+    "expectedIntent": "add_to_cart",
+    "expectedCategories": ["shoes"],
+    "expectedKeywords": ["cheapest", "running", "shoes"]
+  },
+  {
+    "id": "5",
+    "question": "I want to buy a camera for vlogging",
+    "expectedIntent": "search",
+    "expectedCategories": ["cameras"],
+    "expectedKeywords": ["camera", "vlogging"]
+  },
+  {
+    "id": "6",
+    "question": "Show me Apple products",
+    "expectedIntent": "search",
+    "expectedCategories": ["laptops", "phones", "headphones", "watches"],
+    "expectedKeywords": ["apple"]
+  },
+  {
+    "id": "7",
+    "question": "Checkout with my current cart",
+    "expectedIntent": "checkout",
+    "expectedCategories": [],
+    "expectedKeywords": ["checkout"]
+  },
+  {
+    "id": "8",
+    "question": "What's your return policy?",
+    "expectedIntent": "general",
+    "expectedCategories": [],
+    "expectedKeywords": ["return", "policy"]
+  },
+  {
+    "id": "9",
+    "question": "Find me a mechanical keyboard for gaming",
+    "expectedIntent": "search",
+    "expectedCategories": ["keyboards"],
+    "expectedKeywords": ["keyboard", "mechanical", "gaming"]
+  },
+  {
+    "id": "10",
+    "question": "I need a backpack for school",
+    "expectedIntent": "search",
+    "expectedCategories": ["backpacks"],
+    "expectedKeywords": ["backpack", "school"]
+  },
+  {
+    "id": "11",
+    "question": "Show me smart watches with good battery life",
+    "expectedIntent": "search",
+    "expectedCategories": ["watches"],
+    "expectedKeywords": ["watch", "smart", "battery"]
+  },
+  {
+    "id": "12",
+    "question": "Compare Sony and Canon cameras",
+    "expectedIntent": "compare",
+    "expectedCategories": ["cameras"],
+    "expectedKeywords": ["compare", "sony", "canon"]
+  }
+]
